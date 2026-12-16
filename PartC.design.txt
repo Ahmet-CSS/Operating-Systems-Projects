@@ -1,13 +1,13 @@
 
 
 # Emilio Montelongo Luna
-# Student Number: 11317059
-# NSID: rjq760
+# Student Number: [redacted]
+# NSID: [redacted]
 # CMPT 332-Fall-2026
 
 # Ahmet Guldadov
-# Student Number: 11369772
-# NSID: six402
+# Student Number: [redacted]
+# NSID: [redacted]
 # CMPT 332-Fall-2026
 
 
@@ -323,7 +323,7 @@ to check communication, input handling and shutdown
 
 Terminal 1:
 
-six402@s360-drone3:~/cmpt332/a2> ./s-chat 31001 localhost 31002
+[redacted]@s360-drone3:~/cmpt332/a2> ./s-chat 31001 localhost 31002
 Local port: 31001
 Remote host: localhost
 Remote port: 31002
@@ -340,27 +340,27 @@ ServerThread: all workers stopped
 ServerThread: UDP socket closed
 
 exiting threads
-six402@s360-drone3:~/cmpt332/a2> ./s-chat 
+[redacted]@s360-drone3:~/cmpt332/a2> ./s-chat 
 Usage: ./s-chat <localPort> <remoteHost> <remotePort>
 
 exiting threads
-six402@s360-drone3:~/cmpt332/a2> ./s-chat abc localhost 31002
+[redacted]@s360-drone3:~/cmpt332/a2> ./s-chat abc localhost 31002
 Error: invalid local port
 
 exiting threads
-six402@s360-drone3:~/cmpt332/a2> ./s-chat 20000 localhost 31002
+[redacted]@s360-drone3:~/cmpt332/a2> ./s-chat 20000 localhost 31002
 Error: invalid local port
 
 exiting threads
-six402@s360-drone3:~/cmpt332/a2> ./s-chat 31001 localhost abc
+[redacted]@s360-drone3:~/cmpt332/a2> ./s-chat 31001 localhost abc
 Error: invalid remote port
 
 exiting threads
-six402@s360-drone3:~/cmpt332/a2> ./s-chat 31001 localhost 50000
+[redacted]@s360-drone3:~/cmpt332/a2> ./s-chat 31001 localhost 50000
 Error: invalid remote port
 
 exiting threads
-six402@s360-drone3:~/cmpt332/a2> ./s-chat 31001 nonexistent-host.invalid 31002
+[redacted]@s360-drone3:~/cmpt332/a2> ./s-chat 31001 nonexistent-host.invalid 31002
 Local port: 31001
 Remote host: nonexistent-host.invalid
 Remote port: 31002
@@ -369,7 +369,7 @@ UDP socket bound to port 31001
 getaddrinfo: Name or service not known
 
 exiting threads
-six402@s360-drone3:~/cmpt332/a2> ./s-chat 31001 localhost 31002
+[redacted]@s360-drone3:~/cmpt332/a2> ./s-chat 31001 localhost 31002
 Local port: 31001
 Remote host: localhost
 Remote port: 31002
@@ -389,7 +389,7 @@ ServerThread: all workers stopped
 ServerThread: UDP socket closed
 
 exiting threads
-six402@s360-drone3:~/cmpt332/a2> ./s-chat 31001 localhost 31002
+[redacted]@s360-drone3:~/cmpt332/a2> ./s-chat 31001 localhost 31002
 Local port: 31001
 Remote host: localhost
 Remote port: 31002
@@ -408,7 +408,7 @@ ServerThread: all workers stopped
 ServerThread: UDP socket closed
 
 exiting threads
-six402@s360-drone3:~/cmpt332/a2> ./s-chat 31001 localhost 31002
+[redacted]@s360-drone3:~/cmpt332/a2> ./s-chat 31001 localhost 31002
 Local port: 31001
 Remote host: localhost
 Remote port: 31002
@@ -425,7 +425,7 @@ ServerThread: all workers stopped
 ServerThread: UDP socket closed
 
 exiting threads
-six402@s360-drone3:~/cmpt332/a2> printf 'Hello from EOF test\n' | timeout 5 ./s-chat 31001 localhost 31002
+[redacted]@s360-drone3:~/cmpt332/a2> printf 'Hello from EOF test\n' | timeout 5 ./s-chat 31001 localhost 31002
 Local port: 31001
 Remote host: localhost
 Remote port: 31002
@@ -440,9 +440,9 @@ ServerThread: all workers stopped
 ServerThread: UDP socket closed
 
 exiting threads
-six402@s360-drone3:~/cmpt332/a2> echo $?
+[redacted]@s360-drone3:~/cmpt332/a2> echo $?
 0
-six402@s360-drone3:~/cmpt332/a2> { printf '%01500d\n' 0; printf '/quit\n'; } | timeout 5 ./s-chat 31001 localhost 31002
+[redacted]@s360-drone3:~/cmpt332/a2> { printf '%01500d\n' 0; printf '/quit\n'; } | timeout 5 ./s-chat 31001 localhost 31002
 Local port: 31001
 Remote host: localhost
 Remote port: 31002
@@ -458,8 +458,8 @@ ServerThread: all workers stopped
 ServerThread: UDP socket closed
 
 exiting threads
-six402@s360-drone3:~/cmpt332/a2> ^C
-six402@s360-drone3:~/cmpt332/a2> ./s-chat 31001 localhost 31002
+[redacted]@s360-drone3:~/cmpt332/a2> ^C
+[redacted]@s360-drone3:~/cmpt332/a2> ./s-chat 31001 localhost 31002
 Local port: 31001
 Remote host: localhost
 Remote port: 31002
@@ -476,7 +476,7 @@ ServerThread: all workers stopped
 ServerThread: UDP socket closed
 
 exiting threads
-six402@s360-drone3:~/cmpt332/a2> ./s-chat 31001 localhost 31002
+[redacted]@s360-drone3:~/cmpt332/a2> ./s-chat 31001 localhost 31002
 Local port: 31001
 Remote host: localhost
 Remote port: 31002
@@ -494,7 +494,7 @@ ServerThread: all workers stopped
 ServerThread: UDP socket closed
 
 exiting threads
-six402@s360-drone3:~/cmpt332/a2> ./s-chat 31001 localhost 31002
+[redacted]@s360-drone3:~/cmpt332/a2> ./s-chat 31001 localhost 31002
 Local port: 31001
 Remote host: localhost
 Remote port: 31002
@@ -516,9 +516,9 @@ ServerThread: all workers stopped
 ServerThread: UDP socket closed
 
 exiting threads
-six402@s360-drone3:~/cmpt332/a2> ^[[200~./s-chat 31001 localhost 31002~
+[redacted]@s360-drone3:~/cmpt332/a2> ^[[200~./s-chat 31001 localhost 31002~
 bash: ./s-chat: No such file or directory
-six402@s360-drone3:~/cmpt332/a2> ./s-chat 31001 localhost 31002
+[redacted]@s360-drone3:~/cmpt332/a2> ./s-chat 31001 localhost 31002
 Local port: 31001
 Remote host: localhost
 Remote port: 31002
@@ -536,7 +536,7 @@ ServerThread: all workers stopped
 ServerThread: UDP socket closed
 
 exiting threads
-six402@s360-drone3:~/cmpt332/a2> ./s-chat 31001 localhost 31002
+[redacted]@s360-drone3:~/cmpt332/a2> ./s-chat 31001 localhost 31002
 Local port: 31001
 Remote host: localhost
 Remote port: 31002
@@ -557,7 +557,7 @@ ServerThread: all workers stopped
 ServerThread: UDP socket closed
 
 exiting threads
-six402@s360-drone3:~/cmpt332/a2> 
+[redacted]@s360-drone3:~/cmpt332/a2> 
 
 
 Terminal 2
@@ -585,7 +585,7 @@ ServerThread: all workers stopped
 ServerThread: UDP socket closed
 
 exiting threads
-six402@s360-drone3:~/cmpt332/a2> ./s-chat 31002 localhost 31001
+[redacted]@s360-drone3:~/cmpt332/a2> ./s-chat 31002 localhost 31001
 Local port: 31002
 Remote host: localhost
 Remote port: 31001
@@ -606,7 +606,7 @@ ServerThread: all workers stopped
 ServerThread: UDP socket closed
 
 exiting threads
-six402@s360-drone3:~/cmpt332/a2> ./s-chat 31002 localhost 31001
+[redacted]@s360-drone3:~/cmpt332/a2> ./s-chat 31002 localhost 31001
 Local port: 31002
 Remote host: localhost
 Remote port: 31001
@@ -625,7 +625,7 @@ ServerThread: all workers stopped
 ServerThread: UDP socket closed
 
 exiting threads
-six402@s360-drone3:~/cmpt332/a2> ./s-chat 31001 localhost 31003
+[redacted]@s360-drone3:~/cmpt332/a2> ./s-chat 31001 localhost 31003
 Local port: 31001
 Remote host: localhost
 Remote port: 31003
@@ -633,7 +633,7 @@ UDP socket created successefully
 bind: Address already in use
 
 exiting threads
-six402@s360-drone3:~/cmpt332/a2> ./s-chat 31002 localhost 31001
+[redacted]@s360-drone3:~/cmpt332/a2> ./s-chat 31002 localhost 31001
 Local port: 31002
 Remote host: localhost
 Remote port: 31001
@@ -651,7 +651,7 @@ ServerThread: all workers stopped
 ServerThread: UDP socket closed
 
 exiting threads
-six402@s360-drone3:~/cmpt332/a2> ./s-chat 31002 localhost 31001
+[redacted]@s360-drone3:~/cmpt332/a2> ./s-chat 31002 localhost 31001
 Local port: 31002
 Remote host: localhost
 Remote port: 31001
@@ -673,8 +673,8 @@ ServerThread: all workers stopped
 ServerThread: UDP socket closed
 
 exiting threads
-six402@s360-drone3:~/cmpt332/a2> printf 'abc' > /dev/udp/127.0.0.1/31001
-six402@s360-drone3:~/cmpt332/a2> ./s-chat 31002 localhost 31001
+[redacted]@s360-drone3:~/cmpt332/a2> printf 'abc' > /dev/udp/127.0.0.1/31001
+[redacted]@s360-drone3:~/cmpt332/a2> ./s-chat 31002 localhost 31001
 Local port: 31002
 Remote host: localhost
 Remote port: 31001
