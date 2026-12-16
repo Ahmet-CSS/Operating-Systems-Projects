@@ -1,13 +1,13 @@
 /*
  * Emilio Montelongo Luna
- * 11317059
- * rjq760
+ * [redacted]
+ * [redacted]
  * CMPT 332 Fall-2026
  */
 /*
  Ahmet Guldadov
- Student Number: 11369772
- NSID: six402
+ Student Number: [redacted]
+ NSID: [redacted]
  CMPT 332-Fall-2026
 **/
 
