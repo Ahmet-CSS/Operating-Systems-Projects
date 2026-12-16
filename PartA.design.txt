@@ -1,11 +1,11 @@
 # Emilio Montelongo Luna
-# Student Number: 11317059
-# NSID: rjq760
+# Student Number: [redacted]
+# NSID: [redacted]
 # CMPT 332-Fall-2026
 
 # Ahmet Guldadov
-# Student Number: 11369772
-# NSID: six402
+# Student Number: [redacted]
+# NSID: [redacted]
 # CMPT 332-Fall-2026
 
 Thread Implementation
