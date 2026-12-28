@@ -1,16 +1,12 @@
 
 /* CMPT 332 GROUP 18 Change, Fall 2026 */
 /* Emilio Montelongo Luna
- * Student Number: [redacted]
- * NSID:[redacted]
  * CMPT 332-Fall-2026
  */
 
 
 /*
  Ahmet Guldadov
- Student Number: [redacted]
- NSID: [redacted]
  CMPT 332-Fall-2026
 **/
 
