@@ -1,6 +1,4 @@
 /*# Dwight Makaroff   */
-/*# student number    */
-/*# nsid              */
 /*# November 7, 2008  */
 
 /* modified slightly October 2018 */
@@ -19,16 +17,12 @@
 
 /* CMPT 332 GROUP 18 Change, Fall 2026 */
 /* Emilio Montelongo Luna
- * [redacted]
- * [redacted]
  * CMPT 332-Fall-2026
  */
 
 
 /*
  Ahmet Guldadov
- Student Number: [redacted]
- NSID: [redacted]
  CMPT 332-Fall-2026
 **/
 
