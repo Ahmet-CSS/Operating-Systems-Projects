@@ -6,16 +6,12 @@
 
 
 /* Emilio Montelongo Luna
- * Student Number: [redacted]
- * NSID: [redacted]
  * CMPT 332-Fall-2026
  */
 
 
 /*
  Ahmet Guldadov
- Student Number: [redacted]
- NSID: [redacted]
  CMPT 332-Fall-2026
 **/
 
