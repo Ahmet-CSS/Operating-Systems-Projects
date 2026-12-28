@@ -1,11 +1,7 @@
 # Emilio Montelongo Luna
-# Student Number: [redacted]
-# NSID: [redacted]
 # CMPT 332-Fall-2026
 
 # Ahmet Guldadov
-# Student Number: [redacted]
-# NSID: [redacted]
 # CMPT 332-Fall-2026
 
 
@@ -242,23 +238,19 @@ index 0000000..64c3285
 +	clang-format -i $(wildcard kernel/*.[ch] user/*.[ch] mkfs/*.c)
 diff --git a/xv6/user/mutex.c b/xv6/user/mutex.c
 new file mode 100644
-index 0000000..9dc4a7d
+index 0000000..6f92acd
 --- /dev/null
 +++ b/xv6/user/mutex.c
-@@ -0,0 +1,64 @@
+@@ -0,0 +1,60 @@
 +
 +/* CMPT 332 GROUP 18 Change, Fall 2026 */
 +/* Emilio Montelongo Luna
-+ * Student Number: [redacted]
-+ * NSID:[redacted]
 + * CMPT 332-Fall-2026
 + */
 +
 +
 +/*
 + Ahmet Guldadov
-+ Student Number: [redacted]
-+ NSID: [redacted]
 + CMPT 332-Fall-2026
 +**/
 +
@@ -312,10 +304,10 @@ index 0000000..9dc4a7d
 +}
 diff --git a/xv6/user/mutex.h b/xv6/user/mutex.h
 new file mode 100644
-index 0000000..23a2d8c
+index 0000000..f1be38d
 --- /dev/null
 +++ b/xv6/user/mutex.h
-@@ -0,0 +1,26 @@
+@@ -0,0 +1,22 @@
 +/* CMPT 332 GROUP 18 change, Fall 2026 */
 +
 +#ifndef MUTEX_H
@@ -324,16 +316,12 @@ index 0000000..23a2d8c
 +
 +
 +/* Emilio Montelongo Luna
-+ * Student Number: [redacted]
-+ * NSID: [redacted]
 + * CMPT 332-Fall-2026
 + */
 +
 +
 +/*
 + Ahmet Guldadov
-+ Student Number: [redacted]
-+ NSID: [redacted]
 + CMPT 332-Fall-2026
 +**/
 +
@@ -344,23 +332,19 @@ index 0000000..23a2d8c
 +#endif
 diff --git a/xv6/user/prodcons.c b/xv6/user/prodcons.c
 new file mode 100644
-index 0000000..23d60f4
+index 0000000..7003585
 --- /dev/null
 +++ b/xv6/user/prodcons.c
-@@ -0,0 +1,84 @@
+@@ -0,0 +1,80 @@
 +
 +/* CMPT 332 GROUP 18 Change, Fall 2026 */
 +/* Emilio Montelongo Luna
-+ * Student Number: [redacted]
-+ * NSID:[redacted]
 + * CMPT 332-Fall-2026
 + */
 +
 +
 +/*
 + Ahmet Guldadov
-+ Student Number: [redacted]
-+ NSID: [redacted]
 + CMPT 332-Fall-2026
 +**/
 +
